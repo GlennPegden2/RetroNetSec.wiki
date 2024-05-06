@@ -1,3 +1,3 @@
 Attacks
 
-* Ping Of Death
+* [Ping of Death](ping_of_death)
