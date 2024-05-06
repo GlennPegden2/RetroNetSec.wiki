@@ -23,3 +23,7 @@ Hosts that get their IP via dhcp will start at 10.0.2.15
 
 Here is a list of all the attacks [attacks](attacks) and supported
 
+### More Info
+
+[FAQ](faq)
+
